@@ -8,9 +8,9 @@
     * Shelly 2.5: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-Shelly25.zip`
     * Shelly Plug S: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-ShellyPlugS.zip`
 
-  * See [here](../docs/setup-ota.md) for detailed instructions.
+  * See [here](../blob/master/docs/setup-ota.md) for detailed instructions.
 
-  * Script [here](../tools/flash_shelly.sh) for an automated way to update your devices.
+  * Script [here](../blob/master/tools/flash_shelly.sh) for an automated way to update your devices.
     * ./flash_shelly.sh hostname  (for single device)
     * ./flash_shelly.sh -a  (for all devices on the network)
 
@@ -27,5 +27,5 @@
 
  Download it and upload via web interface (this firmware does not support pulling from a remote URL).
 
- Script [here](../tools/flash_shelly.sh) for an automated way to revert your devices to stock firmware.
+ Script [here](../blob/master/tools/flash_shelly.sh) for an automated way to revert your devices to stock firmware.
    * ./flash_shelly.sh -m revert hostname

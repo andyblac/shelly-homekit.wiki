@@ -2,9 +2,17 @@
 
 This firmware exposes Shelly1, SHelly1PM, ShellyPlug-S, Shelly2 and Shelly25 as Apple HomeKit accessories.
 
-Firmware is compatible with stock and can be uploaded via OTA (see below) or [flashed via serial connection](docs/flashing.md).
+Firmware is compatible with stock and can be uploaded via OTA (see [here](../Flashing)) or [flashed via serial connection](../../blob/master/docs/flashing.md).
 
 Reverting to stock firmware is also supported (see below).
 
 *Note:* At the moment only switch functionality is supported - no scheduling, power measurement, etc.
 *Note 2:* Only HomeKit is supported, no Shelly Cloud, MQTT for now.
+
+
+Alternatively, you can support the project by donating:
+
+[![Donate via PayPal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=6KPSKWJDHVLB4)
+
+## License
+This firmware is free software and is distributed under [Apache 2.0 license](LICENSE).

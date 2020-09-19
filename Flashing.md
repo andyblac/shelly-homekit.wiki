@@ -10,7 +10,7 @@
 
   * See [here](../docs/setup-ota.md) for detailed instructions.
 
-  * Script [here](.//tools/flash_shelly.sh) for an automated way to update your devices.
+  * Script [here](../tools/flash_shelly.sh) for an automated way to update your devices.
     * ./flash_shelly.sh hostname  (for single device)
     * ./flash_shelly.sh -a  (for all devices on the network)
 

@@ -1,6 +1,6 @@
 Code contributions are welcome! See open issues and feel free to pick one up.
 
-See [here](docs/development.md) for development environment setup.
+See [here](../../blob/master/docs/development.md) for development environment setup.
 
 Alternatively, you can support the project by donating:
 
